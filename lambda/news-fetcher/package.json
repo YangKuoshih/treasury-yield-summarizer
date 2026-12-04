@@ -5,7 +5,7 @@
     "main": "index.mjs",
     "dependencies": {
         "duck-duck-scrape": "^2.2.5",
-        "@aws-sdk/client-dynamodb": "^3.0.0",
-        "@aws-sdk/lib-dynamodb": "^3.0.0"
+        "@aws-sdk/client-dynamodb": "^3.1184.0",
+        "@aws-sdk/lib-dynamodb": "^3.1184.0"
     }
 }
